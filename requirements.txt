@@ -1,0 +1,21 @@
+# Veri analizi
+pandas==2.1.1
+numpy==1.26.2
+
+# Görselleştirme
+matplotlib==3.8.1
+seaborn==0.12.3
+
+# Doğal Dil İşleme
+nltk==3.8.1
+spacy==3.5.0
+gensim==4.3.0
+
+# Makine Öğrenimi
+scikit-learn==1.3.1
+
+# Notebook çalıştırmak için
+jupyter==1.0.0
+
+# Model kaydetmek/yüklemek için
+joblib==1.3.2
